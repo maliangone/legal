@@ -75,7 +75,7 @@
 <body id="top">
 <main>
 <h1>Privacy Policy — Still Ink</h1>
-<p class="meta">Last updated: 1 December 2026 · Developer: Shenbee · Contact: <a href="mailto:info@shenbee.com">info@shenbee.com</a> · <a href="#zh" lang="zh-Hans" hreflang="zh-Hans">中文</a></p>
+<p class="meta">Last updated: 2 December 2026 · Developer: Shenbee · Contact: <a href="mailto:info@shenbee.com">info@shenbee.com</a> · <a href="#zh" lang="zh-Hans" hreflang="zh-Hans">中文</a></p>
 
 <p class="lede">Still Ink keeps your writing on your device. There is no account and no server that stores what you write, and the app contains no ads and no analytics.</p>
 
@@ -90,15 +90,18 @@
   <li><strong>Water.</strong> Writing in Water mode is never saved: strokes live in memory, fade, and are then gone. If you switch on “Count my Water minutes” (off by default), only the number of minutes is stored.</li>
   <li><strong>Optional counters.</strong> “Keep local usage counts” (off by default) stores how many sessions and minutes you have written by mode and how many exports you have made by format. They contain no text, no identifier, no date and no reference to any scroll, and switching the option off erases them.</li>
   <li><strong>Temporary export files.</strong> An export is written to the app's private temporary storage and removed after it is handed over or cancelled, when the Diary locks, and at the next launch; a shared file is kept for a short grace period so the receiving app can read it. The app also removes copies made by the system share mechanism at launch, on Diary lock, when a share's grace period ends and when data is cleared.</li>
-  <li><strong>Backups.</strong> The Diary database, its side files and its key material are excluded from operating-system backups: Android backup and device-transfer rules skip them, and the Diary directory is marked excluded from iCloud and iTunes backup on iOS. Exclusion relies on the operating system honouring these settings; as a second layer, the Diary is encrypted with a key that stays on the device, so a copy could not be opened elsewhere. The app also asks the operating system to leave your scrolls out of backups (Android backup rules; the iOS app storage directory is marked excluded), so they are not expected to return after a restore. Settings may still be included in your device's own backup, which is controlled by your device and store account settings.</li>
+  <li><strong>Error log.</strong> If something goes wrong, the app keeps a short local error log: only the kind of error, the time and the place in the app's own code, never an error message that could quote your writing. It sits in the app's temporary storage, holds the last 40 entries, is removed by Clear all data, and leaves the device only if you send feedback (see below).</li>
+  <li><strong>Backups.</strong> The Diary database, its side files and its key material are excluded from operating-system backups: Android backup and device-transfer rules skip them, and the Diary directory is marked excluded from iCloud and iTunes backup on iOS. Exclusion relies on the operating system honouring these settings; as a second layer, the Diary is encrypted with a key that stays on the device, so a copy could not be opened elsewhere. The app also asks the operating system to leave your scrolls out of backups (Android backup rules; the iOS app storage directory is marked excluded), so they are not expected to return after a restore. Settings may still be included in your device's own backup, which is controlled by your device and store account settings. To move your writing to another device, use Backup & restore in Settings (see below).</li>
 </ul>
 
 <h2 class="numbered">3. What leaves your device</h2>
 <p>Only what you explicitly send, and the purchase information described below:</p>
 <ul>
   <li><strong>Export and share.</strong> When you export a scroll, the app creates a PNG image, a paged PDF or an InkML file and hands it to the destination you choose: the system share sheet, Save to Photos, or Save to Files. The file leaves the app at that point, and we cannot recall it. Diary exports ask you to authenticate again before anything is rendered.</li>
+  <li><strong>Backup to a file.</strong> The app writes one file holding your scrolls and, only if you switch it on, your Diary, and hands it to the save location you pick (for example Files, iCloud Drive or Google Drive). Including the Diary needs device authentication, and the file is then encrypted with a passphrase you choose (SQLCipher derives the key from it); we never see the passphrase and cannot recover it. A backup without the Diary is not encrypted, so keep it somewhere you trust. Restore reads a file you pick and adds what this device does not have yet. It replaces a scroll or Diary page only when the one on this device is an earlier, unfinished and unsealed state of the same one (everything written on it is also in the backup), or when this device's Diary page for that day is still blank; it never deletes anything else. Restoring Diary pages needs device authentication. We never receive your backups.</li>
   <li><strong>Photos.</strong> Save to Photos adds only the image you exported to your photo library. The app cannot read your photos.</li>
-  <li><strong>Feedback.</strong> “Send feedback” opens a new email in your mail app, addressed to info@shenbee.com, containing the app version and build, your operating system and your device model. It does not contain your writing; you decide what to add and whether to send it. Emails you send us are kept only as long as needed to answer you or to meet legal obligations.</li>
+  <li><strong>Feedback.</strong> “Send feedback” opens a new email in your mail app, addressed to info@shenbee.com, containing the app version and build, your operating system, your device model and, if there are any, the last few lines of the local error log. It does not contain your writing; you decide what to add and whether to send it. Emails you send us are kept only as long as needed to answer you or to meet legal obligations.</li>
+  <li><strong>Rating.</strong> After you finish your third scroll, the app may ask the system to show its own rating sheet, at most once every 60 days. The store handles any rating you give; the app does not learn whether or how you rated.</li>
   <li><strong>Links you tap.</strong> The privacy and terms pages, the developer site, the store listing and the RevenueCat privacy policy open in your browser. Once open, the destination site's own privacy policy applies.</li>
   <li><strong>Purchases.</strong> When you buy or restore Pro, Google Play or the App Store processes the transaction and RevenueCat validates it. They receive purchase and entitlement information, such as an anonymous app user ID, the product identifier, receipt or transaction data, and basic app and device information (for example platform, app version and approximate region). Your writing is never sent to them.</li>
 </ul>
@@ -110,7 +113,7 @@
 <h2 class="numbered">5. Permissions</h2>
 <ul>
   <li><strong>Photos (add only, iOS) and photo-library saving (Android).</strong> Requested only when you choose Save to Photos, to write the exported image into your photo library.</li>
-  <li><strong>Biometrics / Face ID.</strong> Used only to unlock the Diary and to confirm deleting all data. Authentication is performed by the operating system; the app receives only success or failure and never stores or sends biometric data.</li>
+  <li><strong>Biometrics / Face ID.</strong> Used only to unlock the Diary, to confirm a Diary export, a backup that includes the Diary or restoring Diary pages, and to confirm deleting all data. Authentication is performed by the operating system; the app receives only success or failure and never stores or sends biometric data.</li>
 </ul>
 <p>The app does not request access to your location, contacts, camera, microphone or advertising ID, and it does not read your photo library.</p>
 
@@ -118,7 +121,7 @@
 <p>Still Ink is not directed to children under 13. We do not knowingly collect personal information from children. Because writing stays on the device and there are no accounts, the app does not send writing to us. If you believe a child has sent us personal information by email, contact us and we will delete it.</p>
 
 <h2 class="numbered">7. Keeping and deleting your data</h2>
-<p>Your writing stays on your device until you delete it. In Settings, under “Privacy and legal”, <strong>Clear all data</strong> permanently deletes every scroll, the Diary and its key, seals, settings, export files and counters; if a Diary exists, the app asks for device authentication first. Your language choice and the store-verified purchase state are kept. Uninstalling the app removes its local data from that device.</p>
+<p>Your writing stays on your device until you delete it. In Settings, under “Privacy and legal”, <strong>Clear all data</strong> permanently deletes every scroll, the Diary and its key, seals, settings, export files, counters and the error log; if a Diary exists, the app asks for device authentication first. Your language choice and the store-verified purchase state are kept. Uninstalling the app removes its local data from that device. Files you exported and backups you saved with Backup &amp; restore live outside the app, wherever you put them; delete those yourself.</p>
 <p>Clear all data does not delete purchase records held by the app store and RevenueCat. To have those deleted, email <a href="mailto:info@shenbee.com">info@shenbee.com</a> with the subject <span class="subject">Delete my data — Still Ink</span>; we respond within 30 days. The step-by-step path, including what is deleted and what is kept, is on the <a href="https://maliangone.github.io/legal/still-ink-delete-data.html">Delete your data</a> page.</p>
 
 <h2 class="numbered">8. Your rights</h2>
@@ -135,7 +138,7 @@
 <h2 lang="zh-Hans">中文</h2>
 <div lang="zh-Hans">
 <h1>隐私政策 — 静书</h1>
-<p class="meta">最后更新：2026年12月1日 · 开发者：Shenbee · 联系：<a href="mailto:info@shenbee.com">info@shenbee.com</a> · <a href="#top" lang="en">English</a></p>
+<p class="meta">最后更新：2026年12月2日 · 开发者：Shenbee · 联系：<a href="mailto:info@shenbee.com">info@shenbee.com</a> · <a href="#top" lang="en">English</a></p>
 
 <p class="lede">静书把你写的内容留在你的设备上。没有账号，也没有保存你书写内容的服务器；应用内没有广告，也没有统计。</p>
 
@@ -150,15 +153,18 @@
   <li><strong>水写。</strong>水写模式下的书写从不保存：笔迹只存在于内存中，渐渐消散直至消失。如果你打开「记录水写的分钟数」（默认关闭），只会保存分钟数。</li>
   <li><strong>可选计数。</strong>「保存本地使用计数」（默认关闭）会按模式记录书写次数与分钟数，并按格式记录导出次数。其中没有文字、没有标识符、没有日期，也不指向任何一卷；关闭该选项即会清除这些计数。</li>
   <li><strong>临时导出文件。</strong>导出文件写在应用的私有临时存储中，在交给目标应用或取消后、日记锁定时以及下次启动时删除；分享的文件会短暂保留，留出接收应用读取的时间。应用也会在启动、日记锁定、分享宽限期结束和清除数据时，删除系统分享机制留下的副本。</li>
-  <li><strong>备份。</strong>日记数据库、其附属文件和密钥材料不会进入操作系统备份：Android 的备份与设备迁移规则会跳过它们，iOS 上日记目录被标记为不进入 iCloud 和 iTunes 备份。排除依赖操作系统遵守这些设置；作为第二层保护，日记以只留在本设备上的密钥加密，即使有副本也无法在别处打开。应用也会请求操作系统不备份你的卷（Android 的备份规则；iOS 上应用存储目录被标记为不备份），因此恢复设备后不应期待它们回来。设置仍可能包含在你设备自身的备份中，这由你的设备和商店账号设置决定。</li>
+  <li><strong>错误记录。</strong>出错时，应用会在本地留一份简短的错误记录：只有错误类型、时间和出错的代码位置，从不记录可能引用你书写内容的错误信息。它保存在应用的临时存储中，最多保留 40 条，「清除所有数据」会删除它；只有你发送反馈时它才会离开设备（见下文）。</li>
+  <li><strong>备份。</strong>日记数据库、其附属文件和密钥材料不会进入操作系统备份：Android 的备份与设备迁移规则会跳过它们，iOS 上日记目录被标记为不进入 iCloud 和 iTunes 备份。排除依赖操作系统遵守这些设置；作为第二层保护，日记以只留在本设备上的密钥加密，即使有副本也无法在别处打开。应用也会请求操作系统不备份你的卷（Android 的备份规则；iOS 上应用存储目录被标记为不备份），因此恢复设备后不应期待它们回来。设置仍可能包含在你设备自身的备份中，这由你的设备和商店账号设置决定。要把书写内容带到另一台设备，请使用设置里的「备份与恢复」（见下文）。</li>
 </ul>
 
 <h2 class="numbered">3. 会离开设备的内容</h2>
 <p>只有你明确发送的内容，以及下文所述的购买信息：</p>
 <ul>
   <li><strong>导出与分享。</strong>导出某一卷时，应用会生成 PNG 图片、分页 PDF 或 InkML 文件，并交给你选择的目标：系统分享面板、存到相册或存到文件。文件在那一刻离开应用，我们无法撤回。导出日记前会再次要求你验证身份。</li>
+  <li><strong>备份到文件。</strong>应用会生成一个包含你所有卷的文件（只有在你打开开关时才包含日记），并交给你选择的保存位置（例如“文件”、iCloud 云盘或 Google 云端硬盘）。包含日记需要先通过设备验证，文件会用你设的密码加密（SQLCipher 由密码派生密钥）；我们看不到这个密码，也无法替你找回。不含日记的备份不加密，请存放在你信得过的地方。恢复只读取你选的文件，添加这台设备上还没有的内容。只有当设备上的某一卷或某页日记是同一卷（页）更早、尚未完成也没有盖印的状态（上面写过的内容备份里都有），或者这台设备上当天的日记页还是空白时，才会用备份替换它；除此之外不会删除任何东西。恢复日记页需要先通过设备验证。我们从不接收你的备份。</li>
   <li><strong>相册。</strong>「存到相册」只会把你导出的图片写入相册。应用无法读取你的相册。</li>
-  <li><strong>反馈。</strong>「发送反馈」会在你的邮件应用中打开一封写给 info@shenbee.com 的新邮件，其中包含应用版本与构建号、操作系统和设备型号。它不包含你的书写内容；添加什么、是否发送，都由你决定。你发来的邮件只在答复或履行法律义务所需的期间内保留。</li>
+  <li><strong>反馈。</strong>「发送反馈」会在你的邮件应用中打开一封写给 info@shenbee.com 的新邮件，其中包含应用版本与构建号、操作系统、设备型号，以及本地错误记录的最后几行（如果有）。它不包含你的书写内容；添加什么、是否发送，都由你决定。你发来的邮件只在答复或履行法律义务所需的期间内保留。</li>
+  <li><strong>评分。</strong>完成第三卷之后，应用可能请系统显示它自己的评分窗口，60 天内最多一次。你给的评分由应用商店处理，应用不会知道你是否评分或评了几分。</li>
   <li><strong>你点击的链接。</strong>隐私政策与使用条款页面、开发者网站、商店页面和 RevenueCat 隐私政策会在你的浏览器中打开。打开之后，适用目标网站自己的隐私政策。</li>
   <li><strong>购买。</strong>购买或恢复专业版时，由 Google Play 或 App Store 处理交易，RevenueCat 负责验证。它们会收到购买与权益信息，例如匿名的应用用户 ID、商品标识符、收据或交易数据，以及基本的应用与设备信息（例如平台、应用版本和大致地区）。你写的内容绝不会发送给它们。</li>
 </ul>
@@ -170,7 +176,7 @@
 <h2 class="numbered">5. 权限</h2>
 <ul>
   <li><strong>相册（iOS 仅添加）与相册保存（Android）。</strong>只有在你选择「存到相册」时才会请求，用于把导出的图片写入相册。</li>
-  <li><strong>生物识别 / 面容 ID。</strong>仅用于解锁日记和确认删除全部数据。验证由操作系统完成；应用只会收到成功或失败，从不存储或发送生物识别数据。</li>
+  <li><strong>生物识别 / 面容 ID。</strong>仅用于解锁日记、确认导出日记、包含日记的备份或恢复日记页，以及确认删除全部数据。验证由操作系统完成；应用只会收到成功或失败，从不存储或发送生物识别数据。</li>
 </ul>
 <p>应用不会请求位置、通讯录、相机、麦克风或广告 ID，也不会读取你的相册。</p>
 
@@ -178,7 +184,7 @@
 <p>静书不面向 13 岁以下儿童。我们不会有意收集儿童的个人信息。书写内容保存在设备上，也没有账号，因此应用不会把书写内容发送给我们。如果你认为儿童通过邮件向我们发送了个人信息，请联系我们，我们会将其删除。</p>
 
 <h2 class="numbered">7. 数据的保留与删除</h2>
-<p>你写的内容会一直留在设备上，直到你删除它。在设置中，「隐私与条款」下的<strong>清除所有数据</strong>会永久删除所有卷、日记及其密钥、印章、设置、导出文件和计数；如果存在日记，应用会先要求设备验证。你的语言选择和经商店验证的购买状态会保留。卸载应用会删除该设备上的本地数据。</p>
+<p>你写的内容会一直留在设备上，直到你删除它。在设置中，「隐私与条款」下的<strong>清除所有数据</strong>会永久删除所有卷、日记及其密钥、印章、设置、导出文件、计数和错误记录；如果存在日记，应用会先要求设备验证。你的语言选择和经商店验证的购买状态会保留。卸载应用会删除该设备上的本地数据。你导出的文件和用「备份与恢复」保存的备份文件在应用之外、你存放的位置，需要你自己删除。</p>
 <p>清除数据不会删除应用商店和 RevenueCat 保存的购买记录。如需删除这些记录，请发邮件至 <a href="mailto:info@shenbee.com">info@shenbee.com</a>，主题填写 <span class="subject">Delete my data — Still Ink</span>；我们会在 30 天内答复。逐步操作、哪些内容会被删除、哪些会保留，见<a href="https://maliangone.github.io/legal/still-ink-delete-data.html">删除数据</a>页。</p>
 
 <h2 class="numbered">8. 你的权利</h2>
