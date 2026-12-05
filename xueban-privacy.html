@@ -31,8 +31,8 @@
 <h3>Where content goes</h3>
 <ul>
 <li>Xueban subscription: requests pass through our gateway running on Cloudflare and are forwarded by default to the model service of DeepSeek, whose servers are in China. When DeepSeek is unavailable, they go to the backup providers Command Code, OpenCode or OpenAI, whose servers may be in the United States or other countries. The gateway does not store conversations or photos; it stores only a randomly generated install ID, plan status and usage counts, for billing and limits.</li>
-<li>Parent account: before subscribing or buying credit packs, a parent signs in with a Google or Apple account in the Parent Center. The subscription and credit packs belong to that account and can be restored on a new phone. With your own key, buying the one credit pack that confirms the parent also needs a sign-in. Sign-in is handled by Google Firebase Authentication; the gateway receives only a short-lived (about one hour) sign-in token and stores a derived account ID that cannot be reversed. It does not store email addresses, names or profile pictures. Children do not and cannot sign in.</li>
-<li>Your own API key: requests go directly from the phone to the model provider the parent chose (such as DeepSeek or OpenAI), not through our servers (except test versions 0.1.3 and earlier: see Policy updates), and that provider handles the content under its own privacy policy. The key is kept in the phone's secure system storage.</li>
+<li>Parent account: before subscribing or buying credit packs, a parent signs in with a Google or Apple account in the Parent Center. The subscription and credit packs belong to that account and can be restored on a new phone. With your own key, buying a credit pack to confirm the parent, when one is needed, also needs a sign-in. Sign-in is handled by Google Firebase Authentication; the gateway receives only a short-lived (about one hour) sign-in token and stores a derived account ID that cannot be reversed. It does not store email addresses, names or profile pictures. Children do not and cannot sign in.</li>
+<li>Your own API key: requests go directly from the phone to the model provider the parent chose (such as DeepSeek or OpenAI), not through our servers (except test builds of 0.1.3 and earlier that included server-side moderation: see Policy updates), and that provider handles the content under its own privacy policy. The key is kept in the phone's secure system storage.</li>
 </ul>
 <p>Model providers handle content under their API terms. We do not use this content for advertising, do not sell it, and do not share it with other third parties.</p>
 <h3>Information that stays on the phone</h3>
@@ -47,7 +47,7 @@
 <p>Until a parent's payment is confirmed, the child's text and photos are not sent to any model service. If the store refunds the payment, the confirmation is withdrawn.</p>
 <ul>
 <li>Xueban subscription: the first subscription payment is the confirmation. A store free trial charges nothing when it starts and does not count.</li>
-<li>Your own API key (no monthly fee): before starting, a parent buys one credit pack in the store. It is a one-time purchase, not a subscription, and never renews; the credits stay in the parent account, never expire, and can be used directly if you switch to the Xueban subscription.</li>
+<li>Your own API key (no monthly fee): if the parent account has no valid payment yet (a paid, unrefunded subscription or credit pack), a parent buys one credit pack in the store before starting. It is a one-time purchase, not a subscription, and never renews; the credits stay in the parent account, never expire, and can be used directly if you switch to the Xueban subscription.</li>
 </ul>
 <h3>Subscriptions and purchases</h3>
 <p>Subscriptions are paid through Google Play or the Apple App Store and managed by RevenueCat, Inc. RevenueCat receives only the random install ID and the purchase records the store provides. It never receives card details or learning content.</p>
@@ -70,13 +70,13 @@
 <p>Data on the phone is kept until the parent deletes it: Parent Center → "Erase all learning data", or uninstall the app. On Android, Xueban opts out of system cloud backup, so learning data on the phone is not backed up to the cloud. On iPhone, learning data may be included in the phone's iCloud or computer backup, which is kept by the parent's own Apple account or computer; we cannot read it.</p>
 <p>"Erase all learning data" does not delete plan status, credit balance or usage counts on the gateway (these contain no learning content, and deleting them would make paid content unusable); if a parent account is signed in, this phone signs out of it. A parent can tap "Delete account" in the Parent Center to delete the account record on the gateway (including the credit balance) and the Firebase sign-in account. To delete gateway records without signing in, please email us. When an account is deleted, the purchaser record at RevenueCat is deleted too; the stores keep transaction records under their own policies.</p>
 <h3>Children's personal information</h3>
-<p>Xueban is mainly used by children under 14 (under 13 in the United States). Before use, the app asks the parent or guardian to read this policy and the Children's Privacy Rules and to consent after a parent check; one store payment (a subscription or a one-time credit pack) also confirms the parent. The parent or guardian can withdraw consent at any time.</p>
+<p>Xueban is mainly used by children under 14 (under 13 in the United States). Before use, the app asks the parent or guardian to read this policy and the Children's Privacy Rules and to consent after a parent check; a valid store payment (a paid, unrefunded subscription or one-time credit pack) also confirms the parent. The parent or guardian can withdraw consent at any time.</p>
 <h3>Your rights and contacting us</h3>
 <p>You can view, change and delete your child's information and learning records in the Parent Center at any time, and you can withdraw consent.</p>
 <p>For any question, contact us via Parent Center → "Feedback", or email info@shenbee.com. We will reply within 15 business days.</p>
 <h3>Policy updates</h3>
 <p>When this policy changes in an important way, the app asks the parent or guardian to read and consent again at launch.</p>
-<p>Test versions 0.1.3 and earlier (with either plan) sent the child's text and photos to a moderation endpoint on the Xueban gateway (Cloudflare), which could forward them to OpenAI for review. OpenAI review was never switched on at the server, so no content was sent to OpenAI for it; the gateway now refuses these requests without reading their content, and those versions then use only the on-phone filtering. From version 0.1.4 the app no longer sends moderation requests.</p>
+<p>Test builds of 0.1.3 and earlier that included this feature (with either plan) sent the child's text and photos to a moderation endpoint on the Xueban gateway (Cloudflare), which could forward them to OpenAI for review. OpenAI review was never switched on at the server, so no content was sent to OpenAI for it; the gateway now refuses these requests without reading their content, and those versions then use only the on-phone filtering. From version 0.1.4 the app no longer sends moderation requests.</p>
 
 <h2 id="zh">隐私政策（中文）</h2>
 <p class="muted">更新日期：2026 年 12 月 4 日</p>
@@ -95,8 +95,8 @@
 <h3>内容发到哪里</h3>
 <ul>
 <li>学伴订阅：请求经过我们在 Cloudflare 上运行的网关，默认转发给 DeepSeek（深度求索）的模型服务，服务器位于中国；DeepSeek 暂时不可用时，改发给备用服务商 Command Code、OpenCode 或 OpenAI，它们的服务器可能位于美国等其他国家。网关不保存对话内容和照片，只保存一个随机生成的安装编号、套餐状态和用量计数，用来计费和限额。</li>
-<li>家长账号：订阅和购买加油包前，家长需要在家长中心用 Google 或 Apple 账号登录，订阅和加油包记在这个账号上，换手机也能找回；用自带 Key 时，买确认家长身份的那一次加油包也需要登录。登录由 Google Firebase 身份验证完成；网关只收到短时有效（约一小时）的登录凭证，换算成一个无法反推的账号编号保存，不保存邮箱、姓名或头像。孩子不需要、也不能登录。</li>
-<li>自带 API Key：请求从手机直接发往家长自己选择的模型服务商（如 DeepSeek、OpenAI 等），模型请求不经过我们的服务器（0.1.3 及更早的测试版例外：见「政策更新」）；该服务商按其自己的隐私政策处理内容。Key 保存在手机的系统安全存储里。</li>
+<li>家长账号：订阅和购买加油包前，家长需要在家长中心用 Google 或 Apple 账号登录，订阅和加油包记在这个账号上，换手机也能找回；用自带 Key 时，如需买一次加油包确认家长身份，也需要登录。登录由 Google Firebase 身份验证完成；网关只收到短时有效（约一小时）的登录凭证，换算成一个无法反推的账号编号保存，不保存邮箱、姓名或头像。孩子不需要、也不能登录。</li>
+<li>自带 API Key：请求从手机直接发往家长自己选择的模型服务商（如 DeepSeek、OpenAI 等），模型请求不经过我们的服务器（0.1.3 及更早、包含云端审核功能的测试构建例外：见「政策更新」）；该服务商按其自己的隐私政策处理内容。Key 保存在手机的系统安全存储里。</li>
 </ul>
 <p>模型服务商按其 API 服务条款处理内容，我们不把这些内容用于广告，不出售，不与其他第三方共享。</p>
 <h3>只在手机上的信息</h3>
@@ -111,7 +111,7 @@
 <p>家长付款被确认之前，孩子的文字和照片不会发给任何模型服务。商店退款后，确认随之取消。</p>
 <ul>
 <li>学伴订阅：订阅的第一笔付款即是确认。商店的免费试用开始时不扣款，不算确认。</li>
-<li>自带 API Key（免月费）：开始使用前，家长需要在商店买一次加油包。这是一次性购买，不是订阅，不会自动续费；买到的学习点存在家长账号里、不过期，换成学伴订阅时可以直接用。</li>
+<li>自带 API Key（免月费）：家长账号上还没有有效付款（付过费且没有退款的订阅或加油包）时，开始使用前家长需要在商店买一次加油包。这是一次性购买，不是订阅，不会自动续费；买到的学习点存在家长账号里、不过期，换成学伴订阅时可以直接用。</li>
 </ul>
 <h3>订阅与购买</h3>
 <p>订阅通过 Google Play 或 Apple App Store 付款，由 RevenueCat, Inc. 管理。RevenueCat 只收到随机安装编号和商店提供的购买记录，收不到付款卡信息，也收不到学习内容。</p>
@@ -134,13 +134,13 @@
 <p>本机数据一直保留，直到家长删除：家长中心 → 「清除全部学习数据」，或卸载 App。在安卓手机上，学伴关闭了系统云备份，本机学习数据不会被备份到云端；在 iPhone 上，学习数据可能包含在这台手机的 iCloud 备份或电脑备份里，由家长自己的 Apple 账号或电脑保管，我们无法读取。</p>
 <p>「清除全部学习数据」不删除网关上的套餐状态、加油包余额和用量计数（这些不含学习内容，删了就无法再使用已付费的内容）；已登录家长账号时，这台手机会退出账号。家长可以在家长中心点「删除账号」，删除网关上的账号记录（含加油包余额）和 Firebase 上的登录账号；未登录时如需删除网关上的记录，请发邮件联系我们。删除账号时，RevenueCat 上的购买者记录也一并删除；商店按其政策保留交易记录。</p>
 <h3>儿童个人信息</h3>
-<p>学伴主要给不满 14 周岁（美国为 13 周岁）的孩子使用。使用前，App 会请监护人阅读本政策和《儿童个人信息保护规则》，并在家长验证后同意；还需要在商店付款一次（订阅或一次性加油包）确认家长身份。监护人可以随时撤回同意。</p>
+<p>学伴主要给不满 14 周岁（美国为 13 周岁）的孩子使用。使用前，App 会请监护人阅读本政策和《儿童个人信息保护规则》，并在家长验证后同意；还需要有一笔有效的商店付款（付过费且没有退款的订阅或一次性加油包）确认家长身份。监护人可以随时撤回同意。</p>
 <h3>你的权利与联系我们</h3>
 <p>你可以随时在家长中心查看、修改、删除孩子的信息和学习记录，也可以撤回同意。</p>
 <p>有任何问题，请在家长中心 → 「意见反馈」联系我们，或发邮件到 info@shenbee.com，我们会在 15 个工作日内答复。</p>
 <h3>政策更新</h3>
 <p>政策有重要变化时，App 会在启动时再次请监护人阅读并同意。</p>
-<p>0.1.3 及更早的测试版（两种使用方式都是）会把孩子的文字和照片发到学伴网关（Cloudflare）的审核接口，网关原本可以转给 OpenAI 审核。服务端从未开启 OpenAI 审核，没有内容因此发给 OpenAI；现在网关收到这类请求直接拒绝，不读取内容，旧版随后只用手机上的过滤。从 0.1.4 起，App 不再发出审核请求。</p>
+<p>0.1.3 及更早、包含该功能的测试构建（两种使用方式都是）会把孩子的文字和照片发到学伴网关（Cloudflare）的审核接口，网关原本可以转给 OpenAI 审核。服务端从未开启 OpenAI 审核，没有内容因此发给 OpenAI；现在网关收到这类请求直接拒绝，不读取内容，旧版随后只用手机上的过滤。从 0.1.4 起，App 不再发出审核请求。</p>
 
 </body>
 </html>
