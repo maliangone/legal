@@ -60,12 +60,12 @@
 <p>Xueban does not request storage, location, contacts, accessibility, overlay or similar permissions.</p>
 <h3>Safety measures</h3>
 <ul>
-<li>When a child mentions dangerous thoughts or hurting themselves, the app gives a fixed, caring reply that points to a trusted adult and a helpline, instead of letting the model answer freely.</li>
-<li>On-phone filtering (text only, by fixed word lists and rules; there is no server-side moderation): when the child's words include common self-harm phrases, Xueban gives a fixed, caring reply; when what Xueban is about to say contains a listed unsuitable word, that part is neither shown nor read aloud; web addresses and phone numbers are removed. Photos are not checked automatically, and unsuitable content outside the word lists may not be caught, so please keep an eye out and long-press a message to report it.</li>
-<li>Links are removed from model answers; the prompts tell the model never to lead the child out of the app or toward purchases.</li>
+<li>When the child's words include a danger or self-harm phrase from a preset word list, the app gives a fixed, caring reply that points to a trusted adult and a helpline, instead of letting the model answer freely. Phrases outside the list may not be recognised.</li>
+<li>On-phone filtering (text only, by fixed word lists and rules; there is no server-side moderation): when what Xueban is about to say contains a listed unsuitable word, that part is neither shown nor read aloud; web addresses in common formats and phone numbers are removed, but not every web address is guaranteed to be caught. Photos are not checked automatically, and unsuitable content outside the word lists may not be caught, so please keep an eye out and long-press a message or card to report it.</li>
+<li>The prompts tell the model never to give links, lead the child out of the app or toward purchases.</li>
 <li>The Parent Center, settings, feedback and purchases are all behind a parent check.</li>
 </ul>
-<p>AI-generated content may be wrong or inappropriate. If you see such content, long-press the message to report it.</p>
+<p>AI-generated content may be wrong or inappropriate. If you see such content, long-press the message or card to report it.</p>
 <h3>Retention and deletion</h3>
 <p>Data on the phone is kept until the parent deletes it: Parent Center → "Erase all learning data", or uninstall the app. On Android, Xueban opts out of system cloud backup, so learning data on the phone is not backed up to the cloud. On iPhone, learning data may be included in the phone's iCloud or computer backup, which is kept by the parent's own Apple account or computer; we cannot read it.</p>
 <p>"Erase all learning data" does not delete plan status, credit balance or usage counts on the gateway (these contain no learning content, and deleting them would make paid content unusable); if a parent account is signed in, this phone signs out of it. A parent can tap "Delete account" in the Parent Center to delete the account record on the gateway (including the credit balance) and the Firebase sign-in account. To delete gateway records without signing in, please email us. When an account is deleted, the purchaser record at RevenueCat is deleted too; the stores keep transaction records under their own policies.</p>
@@ -76,6 +76,7 @@
 <p>For any question, contact us via Parent Center → "Feedback", or email info@shenbee.com. We will reply within 15 business days.</p>
 <h3>Policy updates</h3>
 <p>When this policy changes in an important way, the app asks the parent or guardian to read and consent again at launch.</p>
+<p>Test versions 0.1.3 and earlier contained a server-side content moderation feature (sending text and photos to OpenAI for review). It was never switched on at the server, so no content was sent to OpenAI for it; the server has now turned it off, and every version uses only the on-phone filtering.</p>
 
 <h2 id="zh">隐私政策（中文）</h2>
 <p class="muted">更新日期：2026 年 12 月 4 日</p>
@@ -123,12 +124,12 @@
 <p>学伴不申请存储、定位、通讯录、无障碍、悬浮窗等权限。</p>
 <h3>安全措施</h3>
 <ul>
-<li>孩子提到危险或伤害自己的想法时，App 给出固定的关怀回复和 12355 青少年服务热线，不交给模型自由回答。</li>
-<li>手机上的过滤（只看文字，按固定词表和规则，没有云端审核）：孩子的话里有常见的自伤说法时，给出固定的关怀回复；学伴要说的话里出现词表里的不当用语时，这段话不显示、不朗读；网址和电话号码会去掉。照片内容不做自动检查，词表之外的不合适内容可能检测不到，请家长留意，看到时长按消息举报。</li>
-<li>模型回答里的链接会被去掉；提示词要求模型不引导离开 App、不引导购买。</li>
+<li>孩子的话里出现预设词表中的危险或自伤说法时，App 给出固定的关怀回复和 12355 青少年服务热线，不交给模型自由回答。词表之外的说法可能识别不到。</li>
+<li>手机上的过滤（只看文字，按固定词表和规则，没有云端审核）：学伴要说的话里出现词表里的不当用语时，这段话不显示、不朗读；常见格式的网址和电话号码会去掉，但不能保证去掉所有网址。照片内容不做自动检查，词表之外的不合适内容可能检测不到，请家长留意，看到时长按消息或卡片举报。</li>
+<li>提示词要求模型不给链接、不引导离开 App、不引导购买。</li>
 <li>家长中心、设置、反馈和购买都在家长验证之后。</li>
 </ul>
-<p>AI 生成的内容可能有错误或不合适，看到时请长按那条消息举报。</p>
+<p>AI 生成的内容可能有错误或不合适，看到时请长按那条消息或卡片举报。</p>
 <h3>保存期限与删除</h3>
 <p>本机数据一直保留，直到家长删除：家长中心 → 「清除全部学习数据」，或卸载 App。在安卓手机上，学伴关闭了系统云备份，本机学习数据不会被备份到云端；在 iPhone 上，学习数据可能包含在这台手机的 iCloud 备份或电脑备份里，由家长自己的 Apple 账号或电脑保管，我们无法读取。</p>
 <p>「清除全部学习数据」不删除网关上的套餐状态、加油包余额和用量计数（这些不含学习内容，删了就无法再使用已付费的内容）；已登录家长账号时，这台手机会退出账号。家长可以在家长中心点「删除账号」，删除网关上的账号记录（含加油包余额）和 Firebase 上的登录账号；未登录时如需删除网关上的记录，请发邮件联系我们。删除账号时，RevenueCat 上的购买者记录也一并删除；商店按其政策保留交易记录。</p>
@@ -139,6 +140,7 @@
 <p>有任何问题，请在家长中心 → 「意见反馈」联系我们，或发邮件到 info@shenbee.com，我们会在 15 个工作日内答复。</p>
 <h3>政策更新</h3>
 <p>政策有重要变化时，App 会在启动时再次请监护人阅读并同意。</p>
+<p>0.1.3 及更早的测试版里有一个云端内容审核功能（把文字和照片发给 OpenAI 审核）。服务端一直没有开启它，没有内容因此发给 OpenAI；现在服务端已将其关闭，所有版本都只用手机上的过滤。</p>
 
 </body>
 </html>
