@@ -13,38 +13,50 @@
 </head>
 <body>
 <h1>Data Deletion — 学伴 (Xueban)</h1>
-<p class="muted">Last updated: 2 December 2026 · <a href="#zh">中文版：数据删除</a></p>
+<p class="muted">Last updated: 5 December 2026 · <a href="#zh">中文版：数据删除</a></p>
 <nav class="muted"><a href="xueban-privacy.html">Privacy</a><a href="xueban-children.html">Children</a><a href="xueban-terms.html">Terms</a><a href="xueban-delete-data.html">Data deletion</a><a href="xueban-support.html">Support</a></nav>
 
 <p>This page explains how to delete data associated with the <strong>学伴 (Xueban)</strong> app, published by <strong>Shenbee</strong>.
-The App has no accounts. See the <a href="xueban-privacy.html">Privacy Policy</a> for details.</p>
-<h2>1. Delete everything from inside the App</h2>
+The child has no account. A parent may sign in with Google or Apple (needed before any purchase). See the <a href="xueban-privacy.html">Privacy Policy</a> for details.</p>
+<h2>1. Erase learning data on this phone</h2>
 <ol>
 <li>Open the App and tap <strong>家长 (Parent)</strong>, then answer the parental check.</li>
 <li>Scroll down and tap <strong>清除全部学习数据 (Erase all learning data)</strong>, then confirm.</li>
 </ol>
-<p>This deletes on the device: the nickname and grade, learning history and summaries, mistake book, review cards, time used and the error log.
-It also deletes this install's record at our gateway (install ID, plan status, usage counters). Uninstalling the App also removes all on-device data.</p>
-<h2>2. Purchase records</h2>
-<p>If you subscribed, a random install ID and the purchase records are held by Google Play / Apple and by RevenueCat, Inc. To request deletion of the
-RevenueCat record, email <a href="mailto:info@shenbee.com">info@shenbee.com</a> with the subject <strong>Delete my data — Xueban</strong> and, if available,
+<p>This deletes on the phone: the nickname and grade, learning history and summaries, mistake book, review cards, time used and the error log.
+If a parent account is signed in, this phone also signs out of it. A parent's own API key and model settings stay. To delete the keys, open 使用方式 (How to use) › 设置 Key / 修改 Key (Set up key / Change key) and tap 删除已保存的 Key (Delete saved keys); this deletes the keys of every provider, and the model settings stay. From version 0.1.4, if a key is saved and consent has not been given or was withdrawn, the welcome screen offers 删除这台手机上保存的模型 Key (Delete model keys saved on this phone) after the parental check. On Android, uninstalling removes them too. On iPhone the keys may stay in the system Keychain after uninstalling, so delete them in the app first. It does <strong>not</strong> delete the billing ledger at our gateway (plan status, credit balance,
+usage counters; no learning content), so paid plans and credits are not lost. Uninstalling the App also removes the on-phone learning data (for keys on iPhone, see above).</p>
+<h2>2. Delete the parent account and the gateway ledger</h2>
+<ol>
+<li>In the Parent Center, under the parent account, tap <strong>删除账号 (Delete account)</strong>.</li>
+<li>Sign in once more to confirm it is you.</li>
+</ol>
+<p>This deletes the account's ledger at our gateway (plan status, credit balance, usage counters; remaining credits are lost), the Firebase sign-in account,
+and the purchaser record at RevenueCat, and signs out every phone using that account. A store subscription is not cancelled automatically: cancel it first
+under 使用方式 › 管理订阅 (Manage subscription). If no parent account was ever signed in, email us to delete this install's gateway ledger (see below).</p>
+<h2>3. By email</h2>
+<p>Email <a href="mailto:info@shenbee.com">info@shenbee.com</a> with the subject <strong>Delete my data — Xueban</strong> and, if available,
 your store order number. We delete it within 30 days and confirm by email.</p>
-<h2>3. Deleted vs. retained</h2>
-<p><strong>Deleted:</strong> all on-device data, the gateway record, and on request the RevenueCat record.
-<strong>Retained:</strong> transaction records that Google Play, Apple and RevenueCat must keep for legal, tax or fraud-prevention purposes.
+<h2>4. Deleted vs. retained</h2>
+<p><strong>Deleted:</strong> on-phone learning data (erase), saved API keys (Delete saved keys), or on-phone learning data by uninstalling (for keys on iPhone, see above); with account deletion or by email, the gateway ledger, the sign-in account and the RevenueCat record.
+<strong>Retained:</strong> transaction records that Google Play and Apple keep under their own policies, and records we must keep for legal, tax or fraud-prevention purposes.
 We never store conversation content or photos on our servers, so there is nothing else to delete.</p>
-<h2>4. Contact</h2>
+<h2>5. Contact</h2>
 <p>Email <a href="mailto:info@shenbee.com">info@shenbee.com</a>.</p>
 
 <h2 id="zh">数据删除（中文）</h2>
 
-<h3>在 App 里删除全部数据</h3>
+<p>孩子没有账号。家长可以用 Google 或 Apple 登录（购买前需要登录）。详见<a href="xueban-privacy.html">隐私政策</a>。</p>
+<h3>清除这台手机上的学习数据</h3>
 <ol><li>打开学伴，点右上角「家长」，回答家长验证题。</li><li>滑到底部，点「清除全部学习数据」并确认。</li></ol>
-<p>会删除本机上的昵称和年级、学习记录和摘要、错题本、复习卡片、使用时长、错误日志，以及学伴网关上这台手机的安装编号、套餐状态和用量计数。卸载 App 也会删除本机全部数据。</p>
-<h3>购买记录</h3>
-<p>订阅过的话，随机安装编号和购买记录保存在 Google Play / Apple 和 RevenueCat。要删除 RevenueCat 上的记录，请发邮件到 <a href="mailto:info@shenbee.com">info@shenbee.com</a>，标题写「Delete my data — Xueban」，可以的话附上商店订单号。我们会在 30 天内删除并回复。</p>
+<p>会删除本机上的昵称和年级、学习记录和摘要、错题本、复习卡片、使用时长、错误日志；已登录家长账号时，这台手机会退出账号。家长自己的 API Key 和模型设置会保留。要删除 Key，打开「使用方式 › 设置 Key / 修改 Key」，点「删除已保存的 Key」，会删除所有服务商的 Key，模型设置保留。从 0.1.4 起，还没有同意或已撤回同意、且本机存有 Key 时，欢迎页上也有「删除这台手机上保存的模型 Key」，通过家长验证即可删除。在安卓上卸载 App 也会删除它们。在 iPhone 上，卸载后 Key 可能仍留在系统钥匙串里，请先在 App 里删除。<strong>不会</strong>删除学伴网关上的计费账本（套餐状态、加油包余额、用量计数，不含学习内容），已付费的内容不会丢。卸载 App 也会删除本机学习数据（iPhone 上的 Key 见上文）。</p>
+<h3>删除家长账号和网关账本</h3>
+<ol><li>家长中心的家长账号下，点「删除账号」。</li><li>再登录一次，确认是你本人。</li></ol>
+<p>会删除这个账号在学伴网关上的账本（套餐状态、加油包余额、用量计数，剩余点数作废）、Firebase 上的登录账号和 RevenueCat 上的购买者记录，所有登录这个账号的手机都会退出。商店里的订阅不会自动取消，请先在「使用方式 › 管理订阅」里取消。从没登录过家长账号的话，请发邮件让我们删除这台手机在网关上的账本。</p>
+<h3>发邮件删除</h3>
+<p>发邮件到 <a href="mailto:info@shenbee.com">info@shenbee.com</a>，标题写「Delete my data — Xueban」，可以的话附上商店订单号。我们会在 30 天内删除并回复。</p>
 <h3>删除与保留</h3>
-<p>删除：本机全部数据、网关记录，以及应你要求删除的 RevenueCat 记录。保留：Google Play、Apple、RevenueCat 依法需要保存的交易记录。我们的服务器从不保存对话内容和照片。</p>
+<p>删除：本机学习数据（清除），已保存的 API Key（删除已保存的 Key），或卸载删除本机学习数据（iPhone 上的 Key 见上文）；删除账号或发邮件时，还有网关账本、登录账号和 RevenueCat 记录。保留：Google Play、Apple 按其政策保存的交易记录，以及我们依法需要保存的记录。我们的服务器从不保存对话内容和照片。</p>
 
 </body>
 </html>
