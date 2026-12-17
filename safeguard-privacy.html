@@ -26,138 +26,128 @@
   </style>
 </head>
 <body>
-  <h1>SafeGuard Family Privacy Policy</h1>
-  <p class="updated">Last updated: July 2026</p>
-  <hr>
-
-  <h2>1. Information We Collect</h2>
-  <p>SafeGuard Family collects the following information to provide parental monitoring services:</p>
-  <ul>
-    <li><strong>Account information</strong> — email address, password hash</li>
-    <li><strong>Device information</strong> — device name, model, OS version</li>
-    <li><strong>Location data</strong> — GPS coordinates, collected at configurable intervals</li>
-    <li><strong>App usage data</strong> — installed apps, usage duration</li>
-    <li><strong>Browser history</strong> — URLs visited in SafeGuard Browser</li>
-    <li><strong>Screen time data</strong> — daily usage, active/idle periods</li>
-  </ul>
-  <p>All data is collected with parental consent and is used solely for the purpose of child safety monitoring.</p>
-
-  <hr>
-  <h2>2. How We Use Your Information</h2>
-  <p>We use collected information to:</p>
-  <ul>
-    <li>Display child device activity to the parent dashboard</li>
-    <li>Enforce parental controls (app whitelisting, URL filtering, screen time limits)</li>
-    <li>Send notifications and alerts (geo-fence, SOS, screen time)</li>
-    <li>Generate weekly activity reports</li>
-    <li>Improve our services and fix technical issues</li>
-  </ul>
-
-  <hr>
-  <h2>3. Data Storage &amp; Security</h2>
-  <ul>
-    <li>All data is stored in Google Firebase (Firestore, Storage) with encryption in transit (TLS)</li>
-    <li>PIN codes are hashed using bcrypt and stored in device secure storage</li>
-    <li>Firestore security rules enforce per-family data isolation</li>
-    <li>We do not sell, share, or transfer personal data to third parties</li>
-  </ul>
-
-  <hr>
-  <h2>4. Data Retention</h2>
-  <ul>
-    <li><strong>Account data</strong> — retained until account deletion</li>
-    <li><strong>Location events</strong> — retained for 90 days, then automatically purged</li>
-    <li><strong>Activity logs</strong> — retained for 90 days</li>
-    <li>You may request deletion of all data by contacting support</li>
-  </ul>
-
-  <hr>
-  <h2>5. Accessibility Service Usage</h2>
-  <p>SafeGuard's child app uses Android's AccessibilityService as an optional enhancement to improve the speed of parental control enforcement. This service:</p>
-  <ul>
-    <li>Detects when apps outside the parent-approved whitelist are opened on the child's device</li>
-    <li>Returns the child to the SafeGuard launcher immediately when a blocked app is detected</li>
-    <li>Does NOT collect, store, or transmit any accessibility data</li>
-    <li>Does NOT read screen content, passwords, or personal information</li>
-    <li>Does NOT interact with UI elements or monitor user input</li>
-    <li>Does NOT perform any action without explicit parent configuration of app rules</li>
-  </ul>
-  <p>The AccessibilityService is optional. You can disable it at any time in Android Settings &rarr; Accessibility &rarr; SafeGuard. The app will continue to enforce parental controls with slightly slower blocking response time using its primary enforcement mechanism (SYSTEM_ALERT_WINDOW + UsageStatsManager).</p>
-  <p><strong>Technical scope:</strong> SafeGuard only listens to <code>TYPE_WINDOW_STATE_CHANGED</code> events (app window switches) and has <code>canRetrieveWindowContent</code> set to <code>false</code>. No on-screen content is ever accessed.</p>
-
-  <hr>
-  <h2>6. Children's Privacy (COPPA)</h2>
-  <p>SafeGuard Family is designed for use by parents to monitor children under 13. We comply with the Children's Online Privacy Protection Act (COPPA):</p>
-  <ul>
-    <li>The child app does not collect personal information directly from children</li>
-    <li>All monitoring is initiated and controlled by the parent</li>
-    <li>Parents may review, delete, or stop collection of their child's data at any time</li>
-    <li>No advertising or tracking SDKs are present in the child app</li>
-  </ul>
-
-  <hr>
-  <h2>7. Singapore PDPA Compliance</h2>
-  <p>For users in Singapore, we comply with the Personal Data Protection Act (PDPA):</p>
-  <ul>
-    <li>We collect personal data only with consent and for stated purposes</li>
-    <li>Data is protected with reasonable security arrangements</li>
-    <li>You may access, correct, or withdraw consent for your personal data</li>
-    <li>Our Data Protection Officer can be reached at info@shenbee.com</li>
-  </ul>
-
-  <hr>
-  <h2>8. GDPR Compliance (EU/EEA)</h2>
-  <p>For users in the European Union and European Economic Area, we comply with the General Data Protection Regulation (GDPR):</p>
-  <ul>
-    <li><strong>Legal basis</strong> — We process personal data based on your explicit consent and the legitimate interest of child safety</li>
-    <li><strong>Right of access</strong> — You may request a copy of all personal data we hold about you</li>
-    <li><strong>Right to rectification</strong> — You may request correction of inaccurate personal data</li>
-    <li><strong>Right to erasure</strong> — You may request deletion of your personal data ("right to be forgotten")</li>
-    <li><strong>Right to data portability</strong> — You may request your data in a structured, machine-readable format</li>
-    <li><strong>Right to object</strong> — You may object to the processing of your personal data</li>
-    <li><strong>Right to restrict processing</strong> — You may request that we limit our processing of your data</li>
-    <li><strong>Data Protection Officer</strong> — Contact us at info@shenbee.com</li>
-  </ul>
-
-  <hr>
-  <h2>9. US State Privacy Laws (CCPA/CPRA)</h2>
-  <p>For users in California and other US states with privacy legislation:</p>
-  <ul>
-    <li><strong>Right to know</strong> — You may request details about the personal information we collect and how it is used</li>
-    <li><strong>Right to delete</strong> — You may request deletion of your personal information</li>
-    <li><strong>Right to opt-out</strong> — We do not sell personal information; no opt-out is required</li>
-    <li><strong>Right to non-discrimination</strong> — We will not discriminate against you for exercising your privacy rights</li>
-    <li><strong>Categories of data collected</strong> — Identifiers, internet activity, and geolocation data (as detailed in Section 1)</li>
-  </ul>
-
-  <hr>
-  <h2>10. International Data Transfers</h2>
-  <ul>
-    <li>Data may be transferred to and processed in countries where Google Cloud infrastructure is located</li>
-    <li>We rely on Google Cloud's data processing agreements and Standard Contractual Clauses for international transfers</li>
-    <li>We take reasonable steps to ensure your data is treated securely and in accordance with this Privacy Policy</li>
-  </ul>
-
-  <hr>
-  <h2>11. Your Rights</h2>
-  <p>You have the right to:</p>
-  <ul>
-    <li>Access your personal data</li>
-    <li>Request correction of inaccurate data</li>
-    <li>Request deletion of your data</li>
-    <li>Withdraw consent for data collection</li>
-    <li>Export your data in a portable format</li>
-  </ul>
-  <p>To exercise these rights, contact us at info@shenbee.com</p>
-
-  <hr>
-  <h2>12. Account Deletion</h2>
-  <p>To delete your account and associated data, follow the steps at <a href="https://maliangone.github.io/legal/safeguard-delete-account.html">Account Deletion</a>.</p>
-
-  <hr>
-  <h2>13. Contact Us</h2>
-  <p>If you have questions about this Privacy Policy, contact us at:</p>
-  <p><strong>Email:</strong> <a href="mailto:info@shenbee.com">info@shenbee.com</a><br>
-  <strong>Website:</strong> <a href="https://maliangone.github.io/legal/safeguard-privacy.html">https://maliangone.github.io/legal/safeguard-privacy.html</a></p>
+<h1>SafeGuard Family Privacy Policy</h1>
+<p><strong>Last updated: December 17, 2026</strong></p>
+<hr>
+<h2>1. Information We Collect</h2>
+<p>SafeGuard Family collects the following information to provide parental monitoring services:</p>
+<ul>
+<li><strong>Account information</strong> — parent email address, optional display name, and account identifier. Firebase Authentication manages password authentication.</li>
+<li><strong>Device information</strong> — device name, model, OS version, device identifiers, and notification tokens</li>
+<li><strong>Location data</strong> — child GPS coordinates when Cloud location tracking is enabled with parental consent</li>
+<li><strong>App usage data</strong> — installed apps and usage duration on supported Android devices; the iOS app does not read the installed-app list</li>
+<li><strong>Browser history</strong> — URLs visited or blocked in SafeGuard Browser</li>
+<li><strong>Screen time data</strong> — daily usage, active/idle periods</li>
+<li><strong>Family settings</strong> — rules, geofences, and device nicknames you enter</li>
+<li><strong>Purchases</strong> — subscription identifiers, transaction records, and entitlement status processed by Apple or Google and RevenueCat. We do not receive your payment-card details.</li>
+<li><strong>Diagnostics and interaction data</strong> — app events, crash reports, and technical diagnostics processed by Firebase Analytics and Crashlytics</li>
+<li><strong>Support requests</strong> — your message and, when signed in, your account identifier and email</li>
+<li><strong>Optional parent newsletter</strong> — an email entered in the child app&#x27;s parent settings to receive parenting tips and product communications. Providing it is optional; contact info@shenbee.com to unsubscribe or delete it.</li>
+</ul>
+<p>Parents must authorize child monitoring. Collection depends on the selected edition, platform, permissions, and features. Local controls store their rules on the device; Cloud features send the data needed for remote family management. Optional newsletter addresses are used for the communications described above.</p>
+<hr>
+<h2>2. How We Use Your Information</h2>
+<p>We use collected information to:</p>
+<ul>
+<li>Display child device activity to the parent dashboard</li>
+<li>Enforce parental controls (app whitelisting, URL filtering, screen time limits)</li>
+<li>Send notifications and alerts (geo-fence, SOS, screen time)</li>
+<li>Generate weekly activity reports</li>
+<li>Improve our services and fix technical issues</li>
+</ul>
+<hr>
+<h2>3. Data Storage &amp; Security</h2>
+<ul>
+<li>Local settings and rules are stored on the device. Cloud account and family data is stored using Google Firebase, with encryption in transit (TLS).</li>
+<li>PIN codes are hashed using bcrypt and stored in device secure storage</li>
+<li>Firestore security rules enforce per-family data isolation</li>
+<li>We do not sell personal data or use it for cross-app advertising tracking. Service providers including Google Firebase, RevenueCat, and the applicable app store process data to provide authentication, storage, notifications, diagnostics, and purchase validation. Parents can access information from devices paired with their family.</li>
+</ul>
+<hr>
+<h2>4. Data Retention</h2>
+<ul>
+<li><strong>Account data</strong> — retained until account deletion</li>
+<li><strong>Location events and activity logs</strong> — retained in the family account until deleted through available controls or account deletion. Turning off collection stops new events; it does not by itself delete earlier records.</li>
+<li><strong>Account deletion</strong> — deleting your account through the app requests removal of associated family data from live systems. Contact info@shenbee.com for deletion assistance, including support messages and optional newsletter data. Records held by payment providers or required for legal and security purposes may follow separate retention requirements.</li>
+<li><strong>Diagnostics</strong> — Firebase Analytics and Crashlytics records follow the retention settings and policies of those services. We do not promise a fixed automatic deletion period for these records.</li>
+</ul>
+<hr>
+<h2>5. Accessibility Service Usage</h2>
+<p>SafeGuard&#x27;s child app uses Android&#x27;s AccessibilityService as an optional enhancement to improve the speed of parental control enforcement. This service:</p>
+<ul>
+<li>Detects when apps outside the parent-approved whitelist are opened on the child&#x27;s device</li>
+<li>Returns the child to the SafeGuard launcher immediately when a blocked app is detected</li>
+<li>Does NOT collect, store, or transmit any accessibility data</li>
+<li>Does NOT read screen content, passwords, or personal information</li>
+<li>Does NOT interact with UI elements or monitor user input</li>
+<li>Does NOT perform any action without explicit parent configuration of app rules</li>
+</ul>
+<p>The AccessibilityService is optional. You can disable it at any time in Android Settings → Accessibility → SafeGuard. The app will continue to enforce parental controls with slightly slower blocking response time using its primary enforcement mechanism (SYSTEM_ALERT_WINDOW + UsageStatsManager).</p>
+<p><strong>Technical scope:</strong> SafeGuard only listens to <code>TYPE_WINDOW_STATE_CHANGED</code> events (app window switches) and has <code>canRetrieveWindowContent</code> set to <code>false</code>. No on-screen content is ever accessed.</p>
+<hr>
+<h2>6. Children&#x27;s Privacy</h2>
+<p>SafeGuard Family is operated by parents or legal guardians to manage their children&#x27;s devices:</p>
+<ul>
+<li>The child app can collect a child&#x27;s device identifiers, location, browser activity, and usage information for authorized family features, as described above.</li>
+<li>All monitoring is initiated and controlled by the parent</li>
+<li>Parents may review, delete, or stop collection of their child&#x27;s data at any time</li>
+<li>There is no advertising SDK or cross-app advertising tracking. Firebase Analytics and Crashlytics process interaction and diagnostic data.</li>
+<li>The newsletter option in parent settings is intended for adults, not children. Contact info@shenbee.com if a child&#x27;s email was provided or monitoring was enabled without appropriate authority.</li>
+</ul>
+<hr>
+<h2>7. Singapore PDPA Compliance</h2>
+<p>For users in Singapore, the following privacy practices and request channels apply:</p>
+<ul>
+<li>We collect personal data only with consent and for stated purposes</li>
+<li>Data is protected with reasonable security arrangements</li>
+<li>You may access, correct, or withdraw consent for your personal data</li>
+<li>Our Data Protection Officer can be reached at info@shenbee.com</li>
+</ul>
+<hr>
+<h2>8. GDPR Compliance (EU/EEA)</h2>
+<p>For users in the European Union and European Economic Area, applicable data protection law may provide the following rights:</p>
+<ul>
+<li><strong>Legal basis</strong> — We process personal data based on your explicit consent and the legitimate interest of child safety</li>
+<li><strong>Right of access</strong> — You may request a copy of all personal data we hold about you</li>
+<li><strong>Right to rectification</strong> — You may request correction of inaccurate personal data</li>
+<li><strong>Right to erasure</strong> — You may request deletion of your personal data (&quot;right to be forgotten&quot;)</li>
+<li><strong>Right to data portability</strong> — You may request your data in a structured, machine-readable format</li>
+<li><strong>Right to object</strong> — You may object to the processing of your personal data</li>
+<li><strong>Right to restrict processing</strong> — You may request that we limit our processing of your data</li>
+<li><strong>Data Protection Officer</strong> — Contact us at info@shenbee.com</li>
+</ul>
+<hr>
+<h2>9. US State Privacy Laws (CCPA/CPRA)</h2>
+<p>For users in California and other US states with privacy legislation:</p>
+<ul>
+<li><strong>Right to know</strong> — You may request details about the personal information we collect and how it is used</li>
+<li><strong>Right to delete</strong> — You may request deletion of your personal information</li>
+<li><strong>Right to opt-out</strong> — We do not sell personal information; no opt-out is required</li>
+<li><strong>Right to non-discrimination</strong> — We will not discriminate against you for exercising your privacy rights</li>
+<li><strong>Categories of data collected</strong> — Identifiers, internet activity, and geolocation data (as detailed in Section 1)</li>
+</ul>
+<hr>
+<h2>10. International Data Transfers</h2>
+<ul>
+<li>Data may be transferred to and processed in countries where Google Cloud infrastructure is located</li>
+<li>We rely on Google Cloud&#x27;s data processing agreements and Standard Contractual Clauses for international transfers</li>
+<li>We take reasonable steps to ensure your data is treated securely and in accordance with this Privacy Policy</li>
+</ul>
+<hr>
+<h2>11. Your Rights</h2>
+<p>You have the right to:</p>
+<ul>
+<li>Access your personal data</li>
+<li>Request correction of inaccurate data</li>
+<li>Request deletion of your data</li>
+<li>Withdraw consent for data collection</li>
+<li>Export your data in a portable format</li>
+</ul>
+<p>To exercise these rights, contact us at info@shenbee.com</p>
+<hr>
+<h2>12. Contact Us</h2>
+<p>If you have questions about this Privacy Policy, contact us at:</p>
+<p><strong>Email:</strong> info@shenbee.com</p>
+<p><strong>Website:</strong> https://maliangone.github.io/legal/safeguard-privacy.html</p>
 </body>
 </html>
